@@ -1,0 +1,37 @@
+# robots.txt — 김선욱한의원 공식 안내 페이지
+# Kim Sunwook Korean Medicine Clinic — official information page
+# 검색엔진과 AI 검색 크롤러 모두 이 페이지를 읽을 수 있도록 허용합니다.
+# All search engines and AI search crawlers are welcome to read this page.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+# 추가 검색·사용자 요청 크롤러 (선택)
+User-agent: Applebot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://ilovecocoa85-sudo.github.io/sitemap.xml
